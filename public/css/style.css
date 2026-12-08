@@ -1,0 +1,213 @@
+
+/* ================= BODY ================= */
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    flex: 1;
+}
+
+/* ================= BUTTONS ================= */
+
+.add-btn {
+    background-color: #fe424d;
+}
+
+.edit-btn {
+    background-color: #fe424d;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    height: 5rem;
+    background-color: white;
+}
+
+.navbar-brand {
+    margin-right: 1rem;
+}
+
+.fa-compass {
+    color: #fe424d;
+    font-size: 2rem;
+}
+
+.navbar-nav .nav-link {
+    color: #222222 !important;
+    white-space: nowrap;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #fe424d !important;
+}
+
+.navbar-collapse {
+    align-items: center;
+}
+
+/* ================= FOOTER ================= */
+
+.f-info-links a {
+    text-decoration: none;
+    color: #222222;
+}
+
+.f-info-links a:hover {
+    text-decoration: underline;
+}
+
+.f-info-links,
+.f-info-socials,
+.f-info-brand {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.f-info-socials i {
+    margin-right: 1rem;
+    font-size: 1.2rem;
+}
+
+.f-info {
+    text-align: center;
+    height: 8rem;
+    background-color: #ebebeb;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ================= LISTING CARDS ================= */
+
+.listing-card {
+    border: none !important;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.card-img-top {
+    border-radius: 1rem !important;
+    width: 100% !important;
+    height: 20rem;
+    object-fit: cover !important;
+}
+
+.card-body {
+    padding: 0.5rem 0 !important;
+}
+
+.card-text {
+    font-weight: 400 !important;
+    color: #222222;
+}
+
+.listing-link {
+    text-decoration: none;
+    display: block;
+}
+
+/* Card Hover Effect */
+
+.card-img-overlay {
+    opacity: 0;
+}
+
+.card:hover .card-img-overlay {
+    opacity: 0.2;
+    background-color: white;
+}
+
+/* IMPORTANT:
+   Bootstrap .row ko override mat karna.
+   .row { display: inline; } use nahi karna.
+*/
+
+/* ================= SHOW PAGE ================= */
+
+.show-img {
+    height: 400px;
+}
+
+/* ================= BUTTONS ================= */
+
+.btns {
+    display: flex;
+}
+
+/* ================= REVIEWS ================= */
+
+.reviews-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.review-card {
+    width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+    .navbar {
+        height: auto;
+        min-height: 5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .reviews-container {
+        grid-template-columns: 1fr;
+    }
+
+    .card-img-top {
+        height: 18rem;
+    }
+}
+
+/* navbar */
+.navbar {
+    min-height: 5rem;
+    background-color: white;
+}
+
+.navbar .container-fluid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    margin: 0 !important;
+}
+
+.navbar-nav .nav-link {
+    color: #222 !important;
+    white-space: nowrap;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #fe424d !important;
+}
+
+/* map */
+#map{
+    height: 400px;
+    width: 90vh;
+}
